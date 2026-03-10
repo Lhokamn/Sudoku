@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 df = pd.read_csv("evolution_ia.csv")
 
 # Calculer une moyenne glissante pour lisser la courbe des erreurs (sur 50 épisodes)
-df['Erreurs_Lissees'] = df['Erreurs'].rolling(window=50).mean()
+df['Erreurs_Lissees'] = df['Erreurs'].rolling(window=10).mean()
 
 fig, ax1 = plt.subplots(figsize=(10, 6))
 
