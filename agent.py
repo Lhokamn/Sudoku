@@ -14,11 +14,11 @@ class SudokuAgent:
         
         self.epsilon = 1.0        
         self.epsilon_min = 0.05  
-        self.epsilon_decay = 0.999
+        self.epsilon_decay = 0.995
         
         # --- NOUVEAU : La Mémoire ---
         self.memory = deque(maxlen=10000) # Se souvient de ses 10 000 derniers coups
-        self.batch_size = 64              # Apprend sur 64 souvenirs à la fois
+        self.batch_size = 128              # Apprend sur 64 souvenirs à la fois
         
         self.load_model()
 
